@@ -409,8 +409,8 @@ function glowTexture() {
 const glowTex = glowTexture();
 
 const [finds, descriptions] = await Promise.all([
-  fetch('finds.json').then(r => r.json()),
-  fetch('descriptions.json').then(r => r.ok ? r.json() : {}).catch(() => ({})),
+  fetch('finds.json', { cache: 'no-cache' }).then(r => r.json()),
+  fetch('descriptions.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : {}).catch(() => ({})),
 ]);
 const describe = f => (descriptions[f.src] || '').trim();
 const depthOf = f => Math.round(-f.pos[1]);
