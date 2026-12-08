@@ -22,6 +22,14 @@ Write each description as the value in `descriptions.json`, keyed by file path. 
 
 `fonts/Cimatics-Base.ttf` is the main font and `fonts/flowstate.otf` is the accent.
 
+## 3D previews
+
+`thumbs/` holds a still of each 3D model, shown in the index and while a model loads. New models need a new still with the same name (`3DModel 20.glb` → `thumbs/3DModel 20.webp`).
+
+## Credits
+
+Cursors: [Lounge](https://www.rw-designer.com/cursor-set/lounge) by juanello, public domain. three.js (MIT) is in `vendor/`.
+
 ## Run locally
 
 ```

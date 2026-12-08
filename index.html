@@ -3,18 +3,23 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <title>things I've found since we left Russia</title>
 <style>
   @font-face { font-family: "Cimatics"; src: url("fonts/Cimatics-Base.ttf") format("truetype"); font-display: swap; }
   @font-face { font-family: "Flowstate"; src: url("fonts/flowstate.otf") format("opentype"); font-display: swap; }
+  /* Lounge cursors by juanello (rw-designer.com, public domain) */
+  html, body, * { cursor: url(cursors/arrow.png) 8 6, default; }
+  a, button, a *, button * { cursor: url(cursors/hand.png) 14 2, pointer !important; }
   :root { --ink: #1c3e52; --soft: rgba(28,62,82,.6); --glass: rgba(226,240,244,.72); }
   html, body { margin: 0; height: 100%; overflow: hidden; background: #9ed6cf; color: var(--ink);
     font: 15px/1.35 "Cimatics", ui-sans-serif, system-ui, sans-serif; -webkit-user-select: none; user-select: none; }
   .accent { font-family: "Flowstate", "Cimatics", serif; }
   a { color: inherit; }
-  canvas#sea { display: block; width: 100vw; height: 100vh; touch-action: none; cursor: grab; }
-  canvas#sea.dragging { cursor: grabbing; }
-  canvas#sea.hot { cursor: pointer; }
+  canvas#sea { display: block; width: 100vw; height: 100vh; touch-action: none; cursor: url(cursors/arrow.png) 8 6, default; }
+  canvas#sea.hot { cursor: url(cursors/hand.png) 14 2, pointer; }
   #veil { position: fixed; inset: 0; pointer-events: none;
     background: radial-gradient(ellipse at center, transparent 55%, rgba(30,70,90,.18) 100%); }
 
@@ -37,7 +42,7 @@
     opacity: 0; transition: opacity .2s; white-space: nowrap; max-width: 80vw; overflow: hidden; text-overflow: ellipsis; }
   #label.on { opacity: 1; }
   #sound { position: fixed; right: 16px; bottom: 16px; background: var(--glass); border: 0; color: inherit;
-    font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 16px; cursor: pointer; }
+    font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 16px; }
   #touch { position: fixed; left: 16px; bottom: 16px; display: none; gap: 10px; }
   #touch button { width: 58px; height: 58px; border-radius: 50%; border: 0; background: var(--glass);
     color: var(--ink); font-size: 20px; touch-action: none; }
@@ -48,13 +53,13 @@
   .overlay.on { display: flex; animation: rise .35s ease-out; }
   @keyframes rise { from { opacity: 0; } to { opacity: 1; } }
   .close { position: fixed; top: 12px; right: 18px; font: inherit; font-size: 34px; line-height: 1; background: none;
-    border: 0; color: var(--ink); cursor: pointer; z-index: 12; }
+    border: 0; color: var(--ink); z-index: 12; }
 
   #viewer { align-items: center; justify-content: center; flex-direction: column; }
   #stage { position: relative; width: min(92vw, 1100px); height: min(78vh, 820px);
     display: flex; align-items: center; justify-content: center; }
   #stage img, #stage video { max-width: 100%; max-height: 100%; border-radius: 4px; box-shadow: 0 10px 50px rgba(30,70,90,.25); }
-  #stage canvas { width: 100%; height: 100%; cursor: grab; touch-action: none; }
+  #stage canvas { width: 100%; height: 100%; touch-action: none; }
   #stage iframe { width: 100%; height: 100%; border: 0; background: #fff; }
   #stage .loading { position: absolute; color: var(--soft); }
   #caption { max-width: min(80vw, 640px); text-align: center; margin-top: 16px; }
@@ -67,13 +72,14 @@
   #index h2 { font-weight: 400; font-style: italic; font-size: 28px; margin: 0 0 4px; }
   #index .sub { color: var(--soft); margin-bottom: 28px; }
   #index .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 22px 16px; }
-  #index .item { cursor: pointer; }
+  #index .item, #index .item * { cursor: url(cursors/hand.png) 14 2, pointer; }
   #index .thumb { aspect-ratio: 1; border-radius: 4px; overflow: hidden; background: rgba(255,255,255,.35);
     display: flex; align-items: center; justify-content: center; }
   #index .thumb img, #index .thumb video { width: 100%; height: 100%; object-fit: cover; }
   #index .thumb .dot { width: 18px; height: 18px; border-radius: 50%; background: #fff;
     box-shadow: 0 0 18px 8px var(--c, #fff); }
-  #index .thumb .m3d { font-size: 13px; color: var(--soft); }
+  #index .thumb img.model { object-fit: contain; padding: 6%; box-sizing: border-box; }
+  #stage .preview { position: absolute; max-width: 60%; max-height: 70%; transition: opacity .6s; pointer-events: none; }
   #index .item:hover .thumb { outline: 1px solid var(--ink); }
   #index .cap { font-size: 13px; margin-top: 6px; }
   #index .cap .d { color: var(--soft); }
@@ -574,7 +580,7 @@ function openFind(dot) {
   } else if (f.kind === 'pdf') {
     const fr = document.createElement('iframe'); fr.src = url; stage.append(fr);
   } else if (f.kind === 'model') {
-    modelView = openModel(url);
+    modelView = openModel(url, f);
   }
 }
 function closeViewer() {
@@ -586,10 +592,13 @@ function closeViewer() {
 viewer.querySelector('.close').onclick = closeViewer;
 viewer.addEventListener('click', e => { if (e.target === viewer || e.target === stage) closeViewer(); });
 
-function openModel(url) {
+const thumbOf = f => 'thumbs/' + encodeURIComponent(f.name.replace(/\.(glb|gltf)$/i, '.webp'));
+function openModel(url, f) {
   const c = document.createElement('canvas');
+  const preview = new Image(); preview.className = 'preview'; preview.src = thumbOf(f); preview.alt = '';
   const loading = document.createElement('div'); loading.className = 'loading'; loading.textContent = 'surfacing… 0%';
-  stage.append(c, loading);
+  loading.style.bottom = '4%';
+  stage.append(preview, c, loading);
   const r = new THREE.WebGLRenderer({ canvas: c, antialias: true, alpha: true });
   r.setPixelRatio(Math.min(devicePixelRatio, 2));
   r.outputColorSpace = THREE.SRGBColorSpace; r.toneMapping = THREE.ACESFilmicToneMapping;
@@ -606,7 +615,7 @@ function openModel(url) {
     s.add(obj);
     cam.near = size / 100; cam.far = size * 100; cam.updateProjectionMatrix();
     cam.position.set(0, size * .3, size * 1.5);
-    loading.remove();
+    loading.remove(); preview.style.opacity = '0';
   }, p => { if (p.total) loading.textContent = `surfacing… ${Math.round(p.loaded / p.total * 100)}%`; },
      () => { loading.textContent = 'this one sank too deep (failed to load)'; });
   const size = () => { const w = c.clientWidth, h = c.clientHeight; r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); };
@@ -636,7 +645,7 @@ function renderIndex() {
       const v = document.createElement('video');
       Object.assign(v, { src: encodeURI(f.src) + '#t=0.5', muted: true, preload: 'metadata', playsInline: true }); th.append(v);
     } else {
-      const m = document.createElement('div'); m.className = 'm3d'; m.textContent = '3d'; th.append(m);
+      const i = new Image(); i.loading = 'lazy'; i.className = 'model'; i.src = thumbOf(f); th.append(i);
     }
     const cap = document.createElement('div'); cap.className = 'cap';
     const desc = isFound ? describe(f) : '';
