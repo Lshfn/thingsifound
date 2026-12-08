@@ -1,0 +1,1135 @@
+[
+ {
+  "src": "finds/3dfinds/3DModel 10.glb",
+  "name": "3DModel 10.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   -47.28,
+   -91.07,
+   1.16
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 11.glb",
+  "name": "3DModel 11.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   49.53,
+   -113.22,
+   -46.76
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 12.glb",
+  "name": "3DModel 12.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   11.21,
+   -95.21,
+   -45.17
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 13.glb",
+  "name": "3DModel 13.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   -19.23,
+   -88.63,
+   -66.23
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 14.glb",
+  "name": "3DModel 14.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   -58.72,
+   -135.33,
+   -16.83
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 15.glb",
+  "name": "3DModel 15.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   -17.7,
+   -138.44,
+   51.87
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 16.glb",
+  "name": "3DModel 16.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   38.75,
+   -96.44,
+   -12.29
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 17.glb",
+  "name": "3DModel 17.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   36.79,
+   -134.07,
+   -49.36
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 18.glb",
+  "name": "3DModel 18.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   -36.13,
+   -80.22,
+   48.78
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 19.glb",
+  "name": "3DModel 19.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   3.55,
+   -109.94,
+   25.46
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 2.glb",
+  "name": "3DModel 2.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   -44.34,
+   -125.18,
+   33.05
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 3.glb",
+  "name": "3DModel 3.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   44.13,
+   -144.6,
+   49.34
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 4.glb",
+  "name": "3DModel 4.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   -46.53,
+   -144.99,
+   -47.2
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 5.glb",
+  "name": "3DModel 5.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   41.22,
+   -161.05,
+   36.08
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 6.glb",
+  "name": "3DModel 6.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   50.3,
+   -147.38,
+   -37.15
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 7.glb",
+  "name": "3DModel 7.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   -28.21,
+   -52.79,
+   -45.72
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 8.glb",
+  "name": "3DModel 8.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   31.51,
+   -91.84,
+   59.84
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 9.glb",
+  "name": "3DModel 9.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   53.05,
+   -90.09,
+   40.8
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel.glb",
+  "name": "3DModel.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   2.34,
+   -140.47,
+   -64.23
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel_1_converted.glb",
+  "name": "3DModel_1_converted.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   37.22,
+   -56.5,
+   12.92
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel_converted.glb",
+  "name": "3DModel_converted.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   27.72,
+   -156.78,
+   -47.93
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/IMG_20261208_172138.jpg",
+  "name": "IMG_20261208_172138.jpg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   47.79,
+   -69.37,
+   18.62
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.04.44.jpeg",
+  "name": "photo_2026-12-08 23.04.44.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   23.35,
+   -52.53,
+   -43.18
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.04.49.jpeg",
+  "name": "photo_2026-12-08 23.04.49.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   10.51,
+   -68.28,
+   -49.54
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.04.51.jpeg",
+  "name": "photo_2026-12-08 23.04.51.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   10.21,
+   -67.19,
+   65.0
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.17.jpeg",
+  "name": "photo_2026-12-08 23.05.17.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   20.3,
+   -90.91,
+   51.8
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.21.jpeg",
+  "name": "photo_2026-12-08 23.05.21.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -53.26,
+   -82.96,
+   -25.77
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.27.jpeg",
+  "name": "photo_2026-12-08 23.05.27.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -31.18,
+   -24.21,
+   43.16
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.30.jpeg",
+  "name": "photo_2026-12-08 23.05.30.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   2.54,
+   -52.15,
+   42.22
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.32.jpeg",
+  "name": "photo_2026-12-08 23.05.32.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   44.21,
+   -83.33,
+   48.64
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.33.jpeg",
+  "name": "photo_2026-12-08 23.05.33.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -5.42,
+   -31.74,
+   34.59
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.35.jpeg",
+  "name": "photo_2026-12-08 23.05.35.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   31.98,
+   -75.85,
+   -58.61
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.38.jpeg",
+  "name": "photo_2026-12-08 23.05.38.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   40.04,
+   -93.83,
+   -56.74
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.39.jpeg",
+  "name": "photo_2026-12-08 23.05.39.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   19.88,
+   -21.46,
+   -46.1
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.40.jpeg",
+  "name": "photo_2026-12-08 23.05.40.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -54.92,
+   -53.88,
+   42.85
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.42.jpeg",
+  "name": "photo_2026-12-08 23.05.42.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   9.71,
+   -86.19,
+   46.86
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.43.jpeg",
+  "name": "photo_2026-12-08 23.05.43.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   50.18,
+   -57.55,
+   38.92
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.44.jpeg",
+  "name": "photo_2026-12-08 23.05.44.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   22.54,
+   -70.71,
+   59.34
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.46.jpeg",
+  "name": "photo_2026-12-08 23.05.46.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   59.29,
+   -10.12,
+   18.83
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.47.jpeg",
+  "name": "photo_2026-12-08 23.05.47.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -36.47,
+   -65.16,
+   50.46
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.49.jpeg",
+  "name": "photo_2026-12-08 23.05.49.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   55.29,
+   -93.38,
+   21.79
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.50.jpeg",
+  "name": "photo_2026-12-08 23.05.50.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -21.82,
+   -74.17,
+   55.51
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.51.jpeg",
+  "name": "photo_2026-12-08 23.05.51.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   39.36,
+   -5.43,
+   37.86
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.53.jpeg",
+  "name": "photo_2026-12-08 23.05.53.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   53.51,
+   -54.93,
+   23.95
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.56.jpeg",
+  "name": "photo_2026-12-08 23.05.56.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -18.98,
+   -26.8,
+   7.96
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.05.57.jpeg",
+  "name": "photo_2026-12-08 23.05.57.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   6.97,
+   -66.12,
+   -35.82
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.01.jpeg",
+  "name": "photo_2026-12-08 23.06.01.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   2.29,
+   -12.52,
+   -50.37
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.02.jpeg",
+  "name": "photo_2026-12-08 23.06.02.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   9.97,
+   -19.08,
+   20.13
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.05.jpeg",
+  "name": "photo_2026-12-08 23.06.05.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   30.72,
+   -77.04,
+   -55.03
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.06.jpeg",
+  "name": "photo_2026-12-08 23.06.06.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   31.94,
+   -26.65,
+   -4.65
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.07.jpeg",
+  "name": "photo_2026-12-08 23.06.07.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   44.49,
+   -43.43,
+   -25.59
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.09.jpeg",
+  "name": "photo_2026-12-08 23.06.09.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   4.0,
+   -47.01,
+   -38.52
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.10.jpeg",
+  "name": "photo_2026-12-08 23.06.10.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   36.55,
+   -7.44,
+   7.65
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.17.jpeg",
+  "name": "photo_2026-12-08 23.06.17.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   34.94,
+   -13.44,
+   -56.98
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.19.jpeg",
+  "name": "photo_2026-12-08 23.06.19.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -18.38,
+   -77.74,
+   55.19
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.20.jpeg",
+  "name": "photo_2026-12-08 23.06.20.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   26.37,
+   -20.1,
+   6.35
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.22.jpeg",
+  "name": "photo_2026-12-08 23.06.22.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -44.13,
+   -57.41,
+   -21.1
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.23.jpeg",
+  "name": "photo_2026-12-08 23.06.23.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -0.26,
+   -17.99,
+   65.96
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.26.jpeg",
+  "name": "photo_2026-12-08 23.06.26.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -58.94,
+   -89.51,
+   31.81
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.27.jpeg",
+  "name": "photo_2026-12-08 23.06.27.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -10.19,
+   -55.45,
+   7.33
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.30.jpeg",
+  "name": "photo_2026-12-08 23.06.30.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   34.98,
+   -60.97,
+   -8.15
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.31.jpeg",
+  "name": "photo_2026-12-08 23.06.31.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   19.14,
+   -8.61,
+   -48.7
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.33.jpeg",
+  "name": "photo_2026-12-08 23.06.33.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   47.78,
+   -9.13,
+   36.65
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.35.jpeg",
+  "name": "photo_2026-12-08 23.06.35.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -26.37,
+   -72.4,
+   38.64
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.36.jpeg",
+  "name": "photo_2026-12-08 23.06.36.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -18.07,
+   -53.1,
+   -23.06
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.38.jpeg",
+  "name": "photo_2026-12-08 23.06.38.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -26.26,
+   -12.79,
+   -63.68
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.39.jpeg",
+  "name": "photo_2026-12-08 23.06.39.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   32.57,
+   -67.04,
+   20.69
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.41.jpeg",
+  "name": "photo_2026-12-08 23.06.41.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -21.29,
+   -76.89,
+   10.12
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.43.jpeg",
+  "name": "photo_2026-12-08 23.06.43.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -64.22,
+   -69.11,
+   -9.49
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.06.44.jpeg",
+  "name": "photo_2026-12-08 23.06.44.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -20.25,
+   -21.71,
+   61.01
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.07.01.jpeg",
+  "name": "photo_2026-12-08 23.07.01.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -46.44,
+   -81.44,
+   -40.22
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.07.04.jpeg",
+  "name": "photo_2026-12-08 23.07.04.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   42.31,
+   -50.66,
+   40.29
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.07.48.jpeg",
+  "name": "photo_2026-12-08 23.07.48.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -19.15,
+   -18.73,
+   -59.89
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.07.53.jpeg",
+  "name": "photo_2026-12-08 23.07.53.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -13.19,
+   -29.77,
+   -1.19
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.07.57.jpeg",
+  "name": "photo_2026-12-08 23.07.57.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -21.57,
+   -13.16,
+   58.44
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.08.00.jpeg",
+  "name": "photo_2026-12-08 23.08.00.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -13.98,
+   -25.1,
+   8.93
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.08.01.jpeg",
+  "name": "photo_2026-12-08 23.08.01.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -30.64,
+   -51.36,
+   -38.59
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.08.03.jpeg",
+  "name": "photo_2026-12-08 23.08.03.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -30.36,
+   -24.98,
+   -59.85
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-08 23.08.04.jpeg",
+  "name": "photo_2026-12-08 23.08.04.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   27.72,
+   -13.49,
+   -51.43
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902285.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902285.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   52.81,
+   -65.05,
+   -33.52
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902286.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902286.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -58.6,
+   -9.05,
+   -29.05
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902287.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902287.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   49.79,
+   -94.79,
+   13.98
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902288.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902288.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   53.45,
+   -13.28,
+   3.91
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902289.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902289.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   37.18,
+   -22.28,
+   -35.9
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902290.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902290.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   27.07,
+   -21.52,
+   -45.23
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902291.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902291.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   6.96,
+   -24.91,
+   -58.12
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902292.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902292.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -6.62,
+   -60.21,
+   61.48
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902293.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902293.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   41.05,
+   -40.44,
+   2.61
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902294.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902294.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -22.79,
+   -34.5,
+   57.0
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902295.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902295.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -17.71,
+   -79.0,
+   55.43
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902296.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902296.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   26.91,
+   -85.08,
+   -1.52
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902297.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902297.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   19.76,
+   -89.0,
+   -26.89
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902298.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902298.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -62.48,
+   -89.65,
+   31.13
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902299.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902299.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -18.51,
+   -8.02,
+   35.81
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902300.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902300.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   51.03,
+   -29.67,
+   -0.58
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902301.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902301.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   30.03,
+   -41.74,
+   -0.57
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902302.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902302.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   61.93,
+   -31.14,
+   -17.62
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902303.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902303.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   14.8,
+   -36.19,
+   -65.98
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902304.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902304.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -2.02,
+   -25.28,
+   41.51
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902305.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902305.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -27.98,
+   -14.53,
+   -35.69
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902306.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902306.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   48.12,
+   -94.41,
+   -20.87
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902307.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902307.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   8.8,
+   -63.44,
+   66.69
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902308.mp4",
+  "name": "telegram-cloud-document-2-5244779685509902308.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -9.52,
+   -21.6,
+   38.33
+  ]
+ }
+]
