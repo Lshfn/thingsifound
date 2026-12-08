@@ -26,6 +26,11 @@
   #count { color: var(--soft); font-size: 13px; }
   #indexLink { position: fixed; right: 22px; top: 20px; font-size: 18px; text-decoration: none;
     border-bottom: 1px solid currentColor; padding-bottom: 1px; text-shadow: 0 0 14px rgba(240,250,252,.7); }
+  #err { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); max-width: min(86vw, 520px);
+    padding: 18px 22px; border-radius: 14px; background: var(--glass); backdrop-filter: blur(8px);
+    text-align: center; display: none; z-index: 20; }
+  #err.on { display: block; }
+  #err small { display: block; margin-top: 10px; color: var(--soft); font-size: 12px; word-break: break-word; }
   #label { position: fixed; left: 50%; bottom: 30px; transform: translateX(-50%); pointer-events: none;
     padding: 6px 14px; border-radius: 20px; background: var(--glass); backdrop-filter: blur(8px);
     opacity: 0; transition: opacity .2s; white-space: nowrap; max-width: 80vw; overflow: hidden; text-overflow: ellipsis; }
@@ -75,8 +80,8 @@
 </style>
 <script type="importmap">
 { "imports": {
-  "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
-  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  "three": "./vendor/three/build/three.module.js",
+  "three/addons/": "./vendor/three/examples/jsm/"
 } }
 </script>
 </head>
@@ -90,6 +95,26 @@
 </div>
 <a id="indexLink" href="#index">index</a>
 <div id="label"></div>
+<div id="err"></div>
+<script>
+  // if the 3D scene fails to start, say so on the page instead of showing an empty sea
+  (function () {
+    var box = document.getElementById('err'), shown = false;
+    function show(msg) {
+      if (shown || document.getElementById('count').textContent) return;   // the sea already started: ignore later hiccups
+      shown = true;
+      var webgl = /webgl|context/i.test(msg);
+      box.innerHTML = webgl
+        ? 'The sea needs 3D graphics (WebGL), and this browser has it turned off.<br>In Chrome: Settings → System → turn on “Use graphics acceleration when available”, then relaunch.'
+        : 'The sea didn’t load. Try reloading the page; if you use an ad or script blocker, allow this site.';
+      var s = document.createElement('small'); s.textContent = msg; box.appendChild(s);
+      box.className = 'on';
+    }
+    addEventListener('error', function (e) { show(String(e.message || (e.error && e.error.message) || e.error || 'error')); });
+    addEventListener('unhandledrejection', function (e) { show(String((e.reason && e.reason.message) || e.reason)); });
+    setTimeout(function () { if (!document.getElementById('count').textContent) show('timed out while loading'); }, 15000);
+  })();
+</script>
 <button id="sound">sound: off</button>
 <div id="touch"><button data-k="fwd">▲</button><button data-k="down">⤓</button><button data-k="up">⤒</button></div>
 
