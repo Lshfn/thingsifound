@@ -231,6 +231,72 @@
   ]
  },
  {
+  "src": "finds/thingsIfound/IMG_20260615_202633.jpg",
+  "name": "IMG_20260615_202633.jpg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -1.72,
+   -28.05,
+   -42.71
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/IMG_20260704_191700.jpg",
+  "name": "IMG_20260704_191700.jpg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   21.2,
+   -20.04,
+   -29.74
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/IMG_20260711_232229.jpg",
+  "name": "IMG_20260711_232229.jpg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   3.97,
+   -77.03,
+   -36.74
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/IMG_20260907_004226_920.jpg",
+  "name": "IMG_20260907_004226_920.jpg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -37.44,
+   -23.36,
+   -22.11
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/IMG_20260926_150808.jpg",
+  "name": "IMG_20260926_150808.jpg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   63.89,
+   -41.62,
+   -7.9
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/IMG_20260930_151445.jpg",
+  "name": "IMG_20260930_151445.jpg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   22.03,
+   -25.75,
+   -16.95
+  ]
+ },
+ {
   "src": "finds/thingsIfound/IMG_20261208_172138.jpg",
   "name": "IMG_20261208_172138.jpg",
   "group": "thingsIfound",
@@ -239,6 +305,50 @@
    47.79,
    -69.37,
    18.62
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/IMG_20261209_144715.jpg",
+  "name": "IMG_20261209_144715.jpg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   15.01,
+   -70.99,
+   64.47
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/VID_20261209_145339.mp4",
+  "name": "VID_20261209_145339.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -41.1,
+   -12.42,
+   54.68
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/VID_20261209_145635.mp4",
+  "name": "VID_20261209_145635.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   43.7,
+   -24.44,
+   21.56
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/VID_20261209_150009.mp4",
+  "name": "VID_20261209_150009.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   11.1,
+   -29.39,
+   -27.55
   ]
  },
  {
