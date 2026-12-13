@@ -1,9 +1,4 @@
 #!/usr/bin/env python3
-"""Scan finds/ and write finds.json — run again after adding or removing files.
-
-Each top-level folder in finds/ becomes a group. Files keep a stable depth
-derived from their name, so re-running never shuffles existing dots.
-"""
 import hashlib, json, math, os
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -17,11 +12,9 @@ KINDS = {
     ".pdf": "pdf",
 }
 
-# depth range (metres below the surface) per folder; anything else uses DEFAULT
 DEPTHS = {"thingsIfound": (4, 95), "3dfinds": (45, 170)}
 DEFAULT = (10, 160)
 
-# depth range for single files that should sit somewhere else (key: "folder/file")
 OVERRIDES = {
     "3dfinds/3DModel 20.glb": (3, 12),
     "3dfinds/3DModel 21.glb": (3, 12),
@@ -60,8 +53,6 @@ for group in sorted(os.listdir(FINDS)):
 with open(os.path.join(ROOT, "finds.json"), "w") as f:
     json.dump(items, f, indent=1, ensure_ascii=False)
 
-# descriptions.json: one entry per file; existing text is kept, new files get "".
-# Write a description as the value; an empty string shows nothing.
 dpath = os.path.join(ROOT, "descriptions.json")
 old = {}
 if os.path.exists(dpath):

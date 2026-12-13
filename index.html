@@ -10,7 +10,6 @@
 <style>
   @font-face { font-family: "Cimatics"; src: url("fonts/Cimatics-Base.ttf") format("truetype"); font-display: swap; }
   @font-face { font-family: "Flowstate"; src: url("fonts/flowstate.otf") format("opentype"); font-display: swap; }
-  /* Lounge cursors by juanello (rw-designer.com, public domain) */
   html, body, * { cursor: url(cursors/arrow.png) 8 6, default; }
   a, button, a *, button * { cursor: url(cursors/hand.png) 14 2, pointer !important; }
   :root { --ink: #1c3e52; --soft: rgba(28,62,82,.6); --glass: rgba(226,240,244,.72); }
@@ -113,11 +112,10 @@
 <div id="label"></div>
 <div id="err"></div>
 <script>
-  // if the 3D scene fails to start, say so on the page instead of showing an empty sea
   (function () {
     var box = document.getElementById('err'), shown = false;
     function show(msg) {
-      if (shown || document.getElementById('count').textContent) return;   // the sea already started: ignore later hiccups
+      if (shown || document.getElementById('count').textContent) return;
       shown = true;
       var webgl = /webgl|context/i.test(msg);
       box.innerHTML = webgl
@@ -150,9 +148,8 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
 
-// ---------- world ----------
 const FLOOR = -180, BOUND = 95;
-const C = h => new THREE.Color(h);   // sRGB hex → linear colour
+const C = h => new THREE.Color(h);
 
 const canvas = document.getElementById('sea');
 const renderer = new THREE.WebGLRenderer({ canvas, antialias: true });
@@ -171,7 +168,6 @@ const fog = new THREE.FogExp2(0x9ed6cf, 0.016);
 scene.fog = fog;
 scene.background = new THREE.Color();
 
-// soft daylight sea: shallow turquoise → misty teal-blue, never black
 const ramp = [[0, C(0xa4dcd2)], [20, C(0x86c6c4)], [60, C(0x67a9b6)], [120, C(0x5190a6)], [200, C(0x467d96)]];
 function waterColor(depth, out) {
   for (let i = 1; i < ramp.length; i++) if (depth <= ramp[i][0]) {
@@ -182,15 +178,13 @@ function waterColor(depth, out) {
 }
 const HAZE = C(0xc9dceb);
 
-// lights
 const hemi = new THREE.HemisphereLight(0xeaf6ff, 0x9fb89a, 1.6);
 scene.add(hemi);
 const sun = new THREE.DirectionalLight(0xfff6e6, 1.6);
 sun.position.set(-30, 100, -60);
 scene.add(sun);
 
-// ---------- sky dome with soft clouds ----------
-const NOISE = /* glsl */`
+const NOISE = `
   float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1,311.7))) * 43758.5453); }
   float noise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);
     return mix(mix(hash(i),hash(i+vec2(1,0)),f.x), mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x), f.y); }
@@ -199,7 +193,7 @@ const sky = new THREE.Mesh(new THREE.SphereGeometry(900, 48, 24), new THREE.Shad
   side: THREE.BackSide, depthWrite: false, fog: false,
   uniforms: { uTime: { value: 0 }, uTop: { value: C(0x4f8fd6) }, uHor: { value: C(0xcfe0ee) } },
   vertexShader: `varying vec3 vDir; void main(){ vDir = normalize(mat3(modelMatrix) * position); gl_Position = projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
-  fragmentShader: NOISE + /* glsl */`
+  fragmentShader: NOISE + `
     uniform float uTime; uniform vec3 uTop, uHor; varying vec3 vDir;
     void main() {
       float h = max(vDir.y, 0.);
@@ -214,9 +208,8 @@ const sky = new THREE.Mesh(new THREE.SphereGeometry(900, 48, 24), new THREE.Shad
     }`,
 }));
 sky.renderOrder = -1;
-camera.add(sky);   // follows the camera, so the horizon never comes closer
+camera.add(sky);
 
-// ---------- water surface ----------
 const surfaceMat = new THREE.ShaderMaterial({
   transparent: true, side: THREE.DoubleSide, depthWrite: false,
   uniforms: {
@@ -224,7 +217,7 @@ const surfaceMat = new THREE.ShaderMaterial({
     uNear: { value: C(0x6f9f98) }, uMid: { value: C(0x46778a) }, uFar: { value: C(0x2f5c74) },
     uShallow: { value: C(0x9fae83) }, uHaze: { value: HAZE }, uLight: { value: C(0xe4f7f2) },
   },
-  vertexShader: /* glsl */`
+  vertexShader: `
     uniform float uTime; varying vec2 vXZ; varying float vDist;
     void main() {
       vec3 p = position;
@@ -234,7 +227,7 @@ const surfaceMat = new THREE.ShaderMaterial({
       vec4 mv = viewMatrix * w; vDist = length(mv.xyz);
       gl_Position = projectionMatrix * mv;
     }`,
-  fragmentShader: NOISE + /* glsl */`
+  fragmentShader: NOISE + `
     uniform float uTime, uUnder; uniform vec3 uFog, uNear, uMid, uFar, uShallow, uHaze, uLight;
     varying vec2 vXZ; varying float vDist;
     float caust(vec2 p) {
@@ -256,7 +249,7 @@ const surfaceMat = new THREE.ShaderMaterial({
         col = mix(col, uFar, smoothstep(90., 400., d));
         vec2 p = vXZ * vec2(.05, .16);
         float n = fbm(p + vec2(uTime*.05, uTime*.12));
-        col *= .9 + n * .22;                                         // soft ripple shading
+        col *= .9 + n * .22;
         float foam = smoothstep(.7, .82, fbm(vXZ*vec2(.09,.3) + vec2(uTime*.03, uTime*.25)) + noise(vXZ*.8)*.08) * smoothstep(200., 20., d);
         col = mix(col, vec3(.97), foam * .8);
         col = mix(col, uHaze, smoothstep(250., 700., d) * .35);
@@ -268,10 +261,9 @@ const surfaceMat = new THREE.ShaderMaterial({
 });
 const surface = new THREE.Mesh(new THREE.PlaneGeometry(1600, 1600, 200, 200), surfaceMat);
 surface.rotation.x = -Math.PI / 2;
-surface.renderOrder = -1;   // draw before the other see-through things so dots and finds stay in front
+surface.renderOrder = -1;
 scene.add(surface);
 
-// ---------- sandy floor with caustics ----------
 function floorHeight(x, z) {
   const r = Math.hypot(x, z);
   return Math.sin(x*.035)*Math.cos(z*.04)*7 + Math.sin(x*.11+z*.07)*2.2 + Math.cos(z*.19-x*.05)*1.1
@@ -281,11 +273,11 @@ let floorMesh, grassMesh;
 const floorMat = new THREE.ShaderMaterial({
   uniforms: { uTime: { value: 0 }, uFog: { value: new THREE.Color() }, uDensity: { value: 0 },
               uSand: { value: C(0xcdb994) }, uDark: { value: C(0x9b8a6c) } },
-  vertexShader: /* glsl */`
+  vertexShader: `
     varying vec3 vW, vN; varying float vDist;
     void main() { vec4 w = modelMatrix*vec4(position,1.); vW = w.xyz; vN = normal;
       vec4 mv = viewMatrix*w; vDist = -mv.z; gl_Position = projectionMatrix*mv; }`,
-  fragmentShader: NOISE + /* glsl */`
+  fragmentShader: NOISE + `
     uniform float uTime, uDensity; uniform vec3 uFog, uSand, uDark; varying vec3 vW, vN; varying float vDist;
     float caust(vec2 p) {
       float c = 0.;
@@ -311,12 +303,11 @@ const floorMat = new THREE.ShaderMaterial({
   scene.add(floorMesh = new THREE.Mesh(g, floorMat));
 }
 
-// seagrass
 const grassMat = new THREE.ShaderMaterial({
   side: THREE.DoubleSide,
   uniforms: { uTime: { value: 0 }, uFog: { value: new THREE.Color() }, uDensity: { value: 0 },
               uA: { value: C(0x5d7a55) }, uB: { value: C(0x9cb486) } },
-  vertexShader: /* glsl */`
+  vertexShader: `
     uniform float uTime; attribute float aPhase; varying float vH, vDist;
     void main() {
       vH = uv.y; vec4 w = instanceMatrix * vec4(position, 1.);
@@ -325,7 +316,7 @@ const grassMat = new THREE.ShaderMaterial({
       vec4 mv = viewMatrix * modelMatrix * w; vDist = -mv.z;
       gl_Position = projectionMatrix * mv;
     }`,
-  fragmentShader: /* glsl */`
+  fragmentShader: `
     uniform vec3 uFog, uA, uB; uniform float uDensity; varying float vH, vDist;
     void main() {
       float f = 1. - exp(-uDensity*uDensity*vDist*vDist);
@@ -349,12 +340,11 @@ const grassMat = new THREE.ShaderMaterial({
   scene.add(grassMesh = grass);
 }
 
-// ---------- sun shafts ----------
 const shaftMat = new THREE.ShaderMaterial({
   transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, side: THREE.DoubleSide,
   uniforms: { uTime: { value: 0 }, uStrength: { value: 1 } },
   vertexShader: `varying vec2 vUv; varying float vD; void main(){ vUv = uv; vec4 mv = modelViewMatrix*vec4(position,1.); vD = -mv.z; gl_Position = projectionMatrix*mv; }`,
-  fragmentShader: /* glsl */`
+  fragmentShader: `
     uniform float uTime, uStrength; varying vec2 vUv; varying float vD;
     void main() {
       float edge = smoothstep(0., .5, vUv.x) * smoothstep(1., .5, vUv.x);
@@ -372,11 +362,10 @@ for (let i = 0; i < 24; i++) {
   scene.add(m); shafts.push(m);
 }
 
-// ---------- drifting specks ----------
 const snowMat = new THREE.ShaderMaterial({
   transparent: true, depthWrite: false,
   uniforms: { uCam: { value: new THREE.Vector3() }, uTime: { value: 0 }, uPx: { value: renderer.getPixelRatio() } },
-  vertexShader: /* glsl */`
+  vertexShader: `
     uniform vec3 uCam; uniform float uTime, uPx; varying float vA;
     const float S = 60.;
     void main() {
@@ -387,7 +376,7 @@ const snowMat = new THREE.ShaderMaterial({
       gl_PointSize = uPx * 36. / d;
       gl_Position = projectionMatrix * mv;
     }`,
-  fragmentShader: /* glsl */`
+  fragmentShader: `
     varying float vA;
     void main() { float r = length(gl_PointCoord - .5);
       gl_FragColor = vec4(vec3(1.), smoothstep(.5, 0., r) * vA * .5); }`,
@@ -400,7 +389,6 @@ const snowMat = new THREE.ShaderMaterial({
   const pts = new THREE.Points(g, snowMat); pts.frustumCulled = false; scene.add(pts);
 }
 
-// ---------- finds ----------
 const COLORS = { image: 0xfff1b8, video: 0xffc4e4, model: 0xb8e2ff, audio: 0xd8ffc0, pdf: 0xe8ffd0 };
 function glowTexture() {
   const c = document.createElement('canvas'); c.width = c.height = 128;
@@ -419,7 +407,6 @@ const [finds, descriptions] = await Promise.all([
 const describe = f => (descriptions[f.src] || '').trim();
 const depthOf = f => Math.round(-f.pos[1]);
 
-// every visit starts fresh: nothing is found until you find it again
 const found = new Set();
 try { localStorage.removeItem('tif-found'); localStorage.removeItem('tif-visited'); } catch {}
 const dots = [];
@@ -436,7 +423,6 @@ for (const f of finds) {
   scene.add(s); dots.push(s);
 }
 
-// ---------- found things drift where they were found ----------
 const gltfLoader = new GLTFLoader(), texLoader = new THREE.TextureLoader();
 const drifters = [];
 function makeDrifter(dot) {
@@ -481,7 +467,6 @@ const countEl = document.getElementById('count');
 const updateCount = () => { countEl.textContent = `${found.size} / ${dots.length} found`; };
 updateCount();
 
-// ---------- input ----------
 const keys = new Set();
 const overlayOpen = () => viewerOpen || indexOpen;
 addEventListener('keydown', e => {
@@ -529,7 +514,6 @@ document.querySelectorAll('#touch button').forEach(b => {
   ['pointerup', 'pointerleave', 'pointercancel'].forEach(t => b.addEventListener(t, () => touchHeld.delete(k)));
 });
 
-// screen-space picking: the nearest dot / drifting thing near the pointer wins
 const proj = new THREE.Vector3();
 function pick() {
   let best = null, bestD = Infinity;
@@ -548,7 +532,6 @@ function pick() {
   return best;
 }
 
-// ---------- viewer ----------
 const viewer = document.getElementById('viewer'), stage = document.getElementById('stage'),
       caption = document.getElementById('caption');
 let viewerOpen = false, modelView = null;
@@ -628,7 +611,6 @@ function openModel(url, f) {
   return () => { alive = false; ro.disconnect(); r.setAnimationLoop(null); ctl.dispose(); r.dispose(); pm.dispose(); };
 }
 
-// ---------- index ----------
 const indexEl = document.getElementById('index'), grid = document.getElementById('grid');
 let indexOpen = false;
 function renderIndex() {
@@ -672,7 +654,6 @@ document.getElementById('indexLink').addEventListener('click', e => { e.preventD
 indexEl.querySelector('.close').onclick = closeIndex;
 if (location.hash === '#index') openIndex();
 
-// ---------- ambient sound ----------
 let audio = null, soundOn = false;
 const soundBtn = document.getElementById('sound');
 function startAudio() {
@@ -693,7 +674,6 @@ soundBtn.onclick = () => {
   if (soundOn) { startAudio(); audio?.ac.resume(); } else audio?.ac.suspend();
 };
 
-// ---------- soundtrack ----------
 const songBtn = document.getElementById('song');
 const song = new Audio('audio/sea-swallow-me.mp3');
 song.loop = true; song.preload = 'none';
@@ -704,7 +684,6 @@ song.onplay = song.onpause = () => {
   songBtn.classList.toggle('on', !song.paused); songBtn.setAttribute('aria-pressed', String(!song.paused));
 };
 
-// ---------- loop ----------
 const vel = new THREE.Vector3(), fwd = new THREE.Vector3(), right = new THREE.Vector3(), acc = new THREE.Vector3();
 const UP = new THREE.Vector3(0, 1, 0), tmpC = new THREE.Color();
 const depthEl = document.getElementById('depth'), labelEl = document.getElementById('label');
@@ -736,7 +715,6 @@ renderer.setAnimationLoop(() => {
   }
   camera.rotation.set(pitch + Math.sin(t * .5) * .006, yaw, Math.sin(t * .37) * .012);
 
-  // environment by depth
   const depth = Math.max(0, -camera.position.y);
   const under = camera.position.y < Math.sin(t * .9) * .15;
   if (under) { waterColor(depth, tmpC); fog.density = 0.017 + Math.min(depth, 180) * 0.00006; }
@@ -758,7 +736,6 @@ renderer.setAnimationLoop(() => {
   for (const s of shafts) s.rotation.y = Math.atan2(camera.position.x - s.position.x, camera.position.z - s.position.z);
   if (audio) audio.lp.frequency.value = 900 - Math.min(depth, 180) * 3.5;
 
-  // dots and drifting finds
   for (const s of dots) {
     const u = s.userData, d = u.drifter;
     if (d) {
@@ -773,7 +750,6 @@ renderer.setAnimationLoop(() => {
         if (play && d.video.paused) d.video.play().catch(() => {});
         else if (!play && !d.video.paused) d.video.pause();
       }
-      // a faint glow stays so you can find them again from afar
       const glow = d.state === 'ready' ? Math.min(.5, Math.max(0, (dist - 18) / 50)) : .6;
       s.material.opacity = glow * Math.max(0, 1.25 - dist / 140) * (under ? 1 : .5);
       s.children[0].material.opacity = s.material.opacity * .35;
@@ -805,12 +781,11 @@ renderer.setAnimationLoop(() => {
   renderer.render(scene, camera);
 });
 
-// the title floats on the horizon and dissolves into the water as you dive
 const titleEl = document.getElementById('title'), dTurb = document.getElementById('dTurb'),
       dDisp = document.getElementById('dDisp'), dBlur = document.getElementById('dBlur');
 let titleGone = false;
 function updateTitle(depth, t) {
-  const d = Math.min(1, Math.max(0, depth / 16));          // 0 at the surface, 1 by 16 m down
+  const d = Math.min(1, Math.max(0, depth / 16));
   if (d >= 1) { if (!titleGone) { titleEl.style.visibility = 'hidden'; titleGone = true; } return; }
   if (titleGone) { titleEl.style.visibility = ''; titleGone = false; }
   const f = innerHeight / (2 * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2)));
