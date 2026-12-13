@@ -43,6 +43,9 @@
   #label.on { opacity: 1; }
   #sound { position: fixed; right: 16px; bottom: 16px; background: var(--glass); border: 0; color: inherit;
     font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 16px; }
+  #song { position: fixed; right: 16px; bottom: 52px; background: var(--glass); border: 0; color: inherit;
+    font: inherit; font-size: 13px; padding: 6px 12px; border-radius: 16px; opacity: .6; transition: opacity .2s; }
+  #song.on { opacity: 1; }
   #touch { position: fixed; left: 16px; bottom: 16px; display: none; gap: 10px; }
   #touch button { width: 58px; height: 58px; border-radius: 50%; border: 0; background: var(--glass);
     color: var(--ink); font-size: 20px; touch-action: none; }
@@ -128,6 +131,7 @@
     setTimeout(function () { if (!document.getElementById('count').textContent) show('timed out while loading'); }, 15000);
   })();
 </script>
+<button id="song" aria-pressed="false">sea swallow me</button>
 <button id="sound">sound: off</button>
 <div id="touch"><button data-k="fwd">▲</button><button data-k="down">⤓</button><button data-k="up">⤒</button></div>
 
@@ -687,6 +691,17 @@ function startAudio() {
 soundBtn.onclick = () => {
   soundOn = !soundOn; soundBtn.textContent = `sound: ${soundOn ? 'on' : 'off'}`;
   if (soundOn) { startAudio(); audio?.ac.resume(); } else audio?.ac.suspend();
+};
+
+// ---------- soundtrack ----------
+const songBtn = document.getElementById('song');
+const song = new Audio('audio/sea-swallow-me.mp3');
+song.loop = true; song.preload = 'none';
+songBtn.onclick = () => {
+  if (song.paused) song.play().catch(() => {}); else song.pause();
+};
+song.onplay = song.onpause = () => {
+  songBtn.classList.toggle('on', !song.paused); songBtn.setAttribute('aria-pressed', String(!song.paused));
 };
 
 // ---------- loop ----------
