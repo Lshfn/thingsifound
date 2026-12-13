@@ -121,6 +121,39 @@
   ]
  },
  {
+  "src": "finds/3dfinds/3DModel 20.glb",
+  "name": "3DModel 20.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   -47.48,
+   -8.11,
+   50.16
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 21.glb",
+  "name": "3DModel 21.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   -54.73,
+   -5.83,
+   -31.73
+  ]
+ },
+ {
+  "src": "finds/3dfinds/3DModel 22.glb",
+  "name": "3DModel 22.glb",
+  "group": "3dfinds",
+  "kind": "model",
+  "pos": [
+   -36.93,
+   -7.59,
+   46.47
+  ]
+ },
+ {
   "src": "finds/3dfinds/3DModel 3.glb",
   "name": "3DModel 3.glb",
   "group": "3dfinds",
@@ -308,17 +341,6 @@
   ]
  },
  {
-  "src": "finds/thingsIfound/IMG_20261209_144715.jpg",
-  "name": "IMG_20261209_144715.jpg",
-  "group": "thingsIfound",
-  "kind": "image",
-  "pos": [
-   15.01,
-   -70.99,
-   64.47
-  ]
- },
- {
   "src": "finds/thingsIfound/VID_20261209_145339.mp4",
   "name": "VID_20261209_145339.mp4",
   "group": "thingsIfound",
@@ -338,17 +360,6 @@
    43.7,
    -24.44,
    21.56
-  ]
- },
- {
-  "src": "finds/thingsIfound/VID_20261209_150009.mp4",
-  "name": "VID_20261209_150009.mp4",
-  "group": "thingsIfound",
-  "kind": "video",
-  "pos": [
-   11.1,
-   -29.39,
-   -27.55
   ]
  },
  {
@@ -979,6 +990,39 @@
   ]
  },
  {
+  "src": "finds/thingsIfound/photo_2026-12-12 20.56.27.jpeg",
+  "name": "photo_2026-12-12 20.56.27.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   1.23,
+   -24.15,
+   29.97
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-12 20.56.31.jpeg",
+  "name": "photo_2026-12-12 20.56.31.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   19.59,
+   -27.1,
+   -66.72
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/photo_2026-12-13 21.27.49.jpeg",
+  "name": "photo_2026-12-13 21.27.49.jpeg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -64.17,
+   -83.43,
+   -3.63
+  ]
+ },
+ {
   "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902285.mp4",
   "name": "telegram-cloud-document-2-5244779685509902285.mp4",
   "group": "thingsIfound",
@@ -1240,6 +1284,94 @@
    -9.52,
    -21.6,
    38.33
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5253752649580324152.mp4",
+  "name": "telegram-cloud-document-2-5253752649580324152.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -54.62,
+   -29.4,
+   -26.3
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5253752649580326761.mp4",
+  "name": "telegram-cloud-document-2-5253752649580326761.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   4.3,
+   -81.25,
+   43.42
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5253752649580326764.mp4",
+  "name": "telegram-cloud-document-2-5253752649580326764.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   66.33,
+   -63.15,
+   17.51
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5253752649580326770.mp4",
+  "name": "telegram-cloud-document-2-5253752649580326770.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -18.09,
+   -29.74,
+   -40.43
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5253752649580326771.mp4",
+  "name": "telegram-cloud-document-2-5253752649580326771.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -32.48,
+   -74.77,
+   -21.7
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5258454968754550589.mp4",
+  "name": "telegram-cloud-document-2-5258454968754550589.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   13.43,
+   -52.46,
+   14.72
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5258454968754550590.mp4",
+  "name": "telegram-cloud-document-2-5258454968754550590.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -36.92,
+   -69.2,
+   -26.83
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5258454968754550591.mp4",
+  "name": "telegram-cloud-document-2-5258454968754550591.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -24.1,
+   -76.86,
+   -34.68
   ]
  }
 ]

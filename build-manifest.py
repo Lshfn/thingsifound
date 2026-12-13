@@ -21,6 +21,13 @@ KINDS = {
 DEPTHS = {"thingsIfound": (4, 95), "3dfinds": (45, 170)}
 DEFAULT = (10, 160)
 
+# depth range for single files that should sit somewhere else (key: "folder/file")
+OVERRIDES = {
+    "3dfinds/3DModel 20.glb": (3, 12),
+    "3dfinds/3DModel 21.glb": (3, 12),
+    "3dfinds/3DModel 22.glb": (3, 12),
+}
+
 
 def rand(name, salt):
     h = hashlib.sha1(f"{salt}:{name}".encode()).hexdigest()
@@ -38,7 +45,8 @@ for group in sorted(os.listdir(FINDS)):
         if not kind:
             continue
         key = f"{group}/{name}"
-        depth = lo + (hi - lo) * rand(key, "d")
+        flo, fhi = OVERRIDES.get(key, (lo, hi))
+        depth = flo + (fhi - flo) * rand(key, "d")
         ang = rand(key, "a") * math.tau
         r = 6 + 64 * math.sqrt(rand(key, "r"))
         items.append({
