@@ -1023,6 +1023,17 @@
   ]
  },
  {
+  "src": "finds/thingsIfound/photo_2026-12-19_chili.jpg",
+  "name": "photo_2026-12-19_chili.jpg",
+  "group": "thingsIfound",
+  "kind": "image",
+  "pos": [
+   -53.14,
+   -35.72,
+   24.16
+  ]
+ },
+ {
   "src": "finds/thingsIfound/telegram-cloud-document-2-5244779685509902285.mp4",
   "name": "telegram-cloud-document-2-5244779685509902285.mp4",
   "group": "thingsIfound",
@@ -1342,6 +1353,50 @@
   ]
  },
  {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5258033357584903706.mp4",
+  "name": "telegram-cloud-document-2-5258033357584903706.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   28.35,
+   -64.08,
+   -32.45
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5258033357584903709.mp4",
+  "name": "telegram-cloud-document-2-5258033357584903709.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -59.79,
+   -7.01,
+   -18.37
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5258033357584903716.mp4",
+  "name": "telegram-cloud-document-2-5258033357584903716.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   -41.35,
+   -65.89,
+   -53.74
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5258033357584903719.mp4",
+  "name": "telegram-cloud-document-2-5258033357584903719.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   47.59,
+   -30.19,
+   32.68
+  ]
+ },
+ {
   "src": "finds/thingsIfound/telegram-cloud-document-2-5258454968754550589.mp4",
   "name": "telegram-cloud-document-2-5258454968754550589.mp4",
   "group": "thingsIfound",
@@ -1372,6 +1427,17 @@
    -24.1,
    -76.86,
    -34.68
+  ]
+ },
+ {
+  "src": "finds/thingsIfound/telegram-cloud-document-2-5273824384669232645.mp4",
+  "name": "telegram-cloud-document-2-5273824384669232645.mp4",
+  "group": "thingsIfound",
+  "kind": "video",
+  "pos": [
+   42.84,
+   -62.85,
+   -7.61
   ]
  }
 ]
